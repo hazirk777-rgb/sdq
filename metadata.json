@@ -1,0 +1,5 @@
+{
+  "name": "Currency Exchange Tracker",
+  "description": "A professional PWA dashboard for tracking currency exchange transactions between AED and PKR.",
+  "requestFramePermissions": []
+}
